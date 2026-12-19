@@ -7,6 +7,8 @@
 
 **Dell Latitude 5410** (Intel 10. Nesil Comet Lake-U) için donanım kimlikleri ve DSDT/ACPI yapısı incelenerek hazırlanmış, `ocvalidate` ile doğrulanmış **OpenCore 1.0.8** EFI yapılandırması.
 
+https://github.com/k0d1r/Dell-Latitude-5410-OpenCore-EFI/issues/1
+
 > [!IMPORTANT]
 > **Paylaşım ve Güvenlik Uyarısı:** Bu depodaki `EFI/OC/config.plist` dosyasında `PlatformInfo → Generic` (`SystemSerialNumber`, `MLB`, `SystemUUID`, `ROM`) alanları bilinçli olarak sıfırlanmış/örnek değerlerle bırakılmıştır. Kurulum veya Apple ID / iServices girişi öncesinde **[GenSMBIOS](https://github.com/corpnewt/GenSMBIOS)** kullanarak `MacBookPro16,3` için kendi benzersiz değerlerinizi üretin.
 
